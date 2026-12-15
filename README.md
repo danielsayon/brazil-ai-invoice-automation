@@ -29,7 +29,7 @@ flowchart LR
     A -.-x|never reads| S
 ```
 
-- **The program does the data work, locally.** It reads the spreadsheet on the user's own computer, fills the portal and saves the PDF. Client data only ever goes to the government portal and to the email server the user configures.
+- **The program does the data work, locally.** It reads the spreadsheet on the user's own computer, fills in the fields and information the portal requests, and saves the PDF. Client data only ever goes to the government portal and to the email server the user configures.
 - **The AI does the operations work, blind.** The Claude skill helps with running and maintaining the program: starting it, reading sanitized error logs and fixing selectors when the portal changes. The skill explicitly forbids reading the spreadsheet, the PDFs, the invoice folder or the screen while data is displayed. The programs return only status codes to the AI, such as `ENVIO_OK` or `ENVIO_ERRO: <reason without data>`.
 
 ## Safety by design
